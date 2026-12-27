@@ -33,14 +33,14 @@ SEE [SCHEMATICS](KiCAD/FOC.pdf)
 
 ## BOM
 
-| Category           | Item             |    Quantity | Supplier     | Unit Cost (USD) | Total Cost (USD) | Notes                               |
+| Category           | Item             |    Quantity | Supplier     | Unit Cost (USD) | Total Cost (USD) | Link                                |
 | ------------------ | ---------------- | ----------: | ------------ | --------------: | ---------------: | ----------------------------------- |
-| PCB manufacturing  | JLCPCB order     |           1 | JLCPCB       |         $427.16 |          $427.16 | JLCPCB order subtotal               |
+| PCB manufacturing  | JLCPCB order     |           1 | JLCPCB       |         $427.16 |          $427.16 | [JLCPCB](https://jlcpcb.com/)       |
 | Shipping           | FedEx shipping   |           1 | FedEx        |          $36.62 |           $36.62 | Included in the quoted JLCPCB total |
-| Passive components | SMD resistors    | As required | Daraz        |           $0.00 |            $0.00 | Already owned                       |
-| Passive components | SMD capacitors   | As required | Daraz        |           $0.00 |            $0.00 | Already owned                       |
-| Passive components | Circular magnets |      1 pack | Amazon India |           $2.65 |            $2.65 | Ordered from amazon.in              |
-| **TOTAL**          |                  |             |              |                 |      **$466.43** |                                     |
+| Passive components | SMD resistors    | As required | Daraz        |           $0.00 |            $8.77 | [DARAZ](https://tinyurl.com/mw74cxa4)|
+| Passive components | SMD capacitors   | As required | Daraz        |           $0.00 |            $9.01 | [DARAZ](https://tinyurl.com/2kce6a92)|
+| Passive components | Circular magnets |      1 pack | Amazon India |           $2.65 |            $2.79 | [DARAZ](https://tinyurl.com/ytk3dbv5)|
+| **TOTAL**          |                  |             |              |                 |      **$484.35** |                                     |
 
 ### SEE [BOM](BOM.csv)
 
