@@ -1,7 +1,7 @@
-Category,Item,Quantity,Supplier,Unit Cost (USD),Total Cost (USD),Notes
-PCB manufacturing,JLCPCB order,1,JLCPCB,427.16,427.16,JLCPCB order subtotal, excluding FedEx shipping
-Shipping,FedEx shipping,1,JLCPCB / FedEx,36.62,36.62,Included in the quoted JLCPCB total
-Passive components,SMD resistors,As required,Daraz,0.0,0.0,Already owned
-Passive components,SMD capacitors,As required,Daraz,0.0,0.0,Already owned
-Passive components,Circular magnets, 1 pack, Amazon India, 2.65, 2.65, Ordered from amazon.in
-TOTAL,Total project cost,,,,466.43,,
+Category,Item,Quantity,Supplier,Unit Cost (USD),Total Cost (USD),Link
+PCB manufacturing,JLCPCB order,1,JLCPCB,427.16,427.16,https://jlcpcb.com/
+Shipping,FedEx shipping,1,FedEx,36.62,36.62,Included in the quoted JLCPCB total
+Passive components,SMD resistors,As required,Daraz,0.00,8.77,https://tinyurl.com/mw74cxa4
+Passive components,SMD capacitors,As required,Daraz,0.00,9.01,https://tinyurl.com/2kce6a92
+Passive components,Circular magnets,1 pack,Amazon India,2.65,2.79,https://tinyurl.com/ytk3dbv5
+TOTAL,,,,,484.35,
